@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Ziad Eldeep - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <canvas id="stars"></canvas>
+    
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="#home">Ziad Eldeep</a>
+        </div>
+        <div class="site-controls" aria-label="Website preferences">
+            <button class="control-btn" id="language-toggle" type="button" aria-label="Switch language">Arabic</button>
+            <button class="control-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><i class="fas fa-sun"></i></button>
+        </div>
+        <button class="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a href="#home" class="active"><span data-i18n="navHome">HOME</span></a>
+            <a href="#about"><span data-i18n="navAbout">ABOUT</span></a>
+            <a href="#skills"><span data-i18n="navSkills">MY SKILLS</span></a>
+            <a href="#projects"><span data-i18n="navProjects">PROJECTS</span></a>
+            <a href="#arcade"><span data-i18n="navGame">MINI GAME</span></a>
+            <a href="#contact"><span data-i18n="navContact">CONTACT</span></a>
+        </div>
+    </nav>
+
+    <section id="home" class="container">
+        <div class="content">
+            <span class="eyebrow"><span class="status-dot"></span> <span data-i18n="welcome">WELCOME TO MY PORTFOLIO</span></span>
+            <h1><span data-i18n="hello">Hello, I'm</span> <span class="gradient-text">Ziad Eldeep</span></h1>
+            <h2><span data-i18n="heroRole">Full Stack Developer</span> <span class="hero-accent" data-i18n="heroAccent">&amp; Creative Problem Solver</span></h2>
+            <p data-i18n="heroDescription">I enjoy building modern and responsive web applications that solve real-world problems.</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/ZiaEldeep137" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ziad-eldeep-21914a216/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/z01025381989" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                <!-- <a href="#contact"><i class="fab fa-instagram"></i></a> -->
+            </div>
+            
+            <a href="https://drive.google.com/file/d/1I0UYfWo4QyPBXnerfAo0QGjMB6ErsyRI/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cv-button"><span data-i18n="downloadCv">Download CV</span> <i class="fas fa-download"></i></a>
+            <a href="#projects" class="text-button"><span data-i18n="exploreWork">Explore my work</span> <i class="fas fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <p class="section-kicker" data-i18n="aboutKicker">A LITTLE INTRODUCTION</p>
+            <h2 class="section-title"><span data-i18n="aboutTitle">ABOUT</span> <span class="gradient-text" data-i18n="me">ME</span></h2>
+            <div class="title-underline"></div>
+            
+            <div class="about-grid">
+                <div class="profile-image-container">
+                    <img src="images/profile.jpg" alt="Ziad Eldeep profile  photo" class="profile-image">
+                </div>
+                
+                <div class="about-info">
+                    <h3 class="role" data-i18n="aboutRole">Full Stack Developer</h3>
+                    
+                    <div class="about-text">
+                        <p data-i18n="aboutText1">My name is Ziad Eldeep. I am a Programmer, and I graduated from Banha University in 2024. I am proud to share that I successfully graduated from the Faculty.</p>
+                        
+                        <p data-i18n="aboutText2">During the years of faculty, I gained extensive knowledge and practical experience in both front-end and back-end development. On the front end, I mastered HTML, CSS, JavaScript, and React. On the back end, I specialized in NextJs , NodeJs & PHP  . Additionally, I developed strong skills in working with MySQL databases & Mongodb.</p>
+                        
+                        <p data-i18n="aboutText3">Throughout the course, I applied my skills by building numerous projects, which helped solidify my learning and enhance my practical experience. I am excited to advance my career as a proficient full stack developer, capable of delivering innovative and complete solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="skills-content">
+            <p class="section-kicker" data-i18n="skillsKicker">WHAT I WORK WITH</p>
+            <h2 class="section-title"><span data-i18n="my">MY</span> <span class="gradient-text" data-i18n="skills">SKILLS</span></h2>
+            <div class="title-underline"></div>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-file-code"></i>
+                    <span>TypeScript</span>
+                </div>
+                
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <span>React.js</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-php"></i>
+                    <span>PHP</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-laravel"></i>
+                    <span>Laravel</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-wind"></i>
+                    <span>Tailwind</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <span>Bootstrap</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="projects-content">
+            <p class="section-kicker" data-i18n="projectsKicker">SELECTED WORK</p>
+            <h2 class="section-title"><span data-i18n="latest">LATEST</span> <span class="gradient-text" data-i18n="projects">PROJECTS</span></h2>
+            <div class="title-underline"></div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <iframe src="https://quiz-quest-henna.vercel.app/" title="QuizQuest project preview" loading="lazy"></iframe>
+                        <div class="project-overlay">
+                            <a href="https://quiz-quest-henna.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>QuizQuest</h3>
+                        <p data-i18n="projectText1">A dynamic quiz platform for creating and taking quizzes. Built with modern web technologies to provide an interactive learning experience.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-html5"></i> HTML</span>
+                            <span><i class="fab fa-css3-alt"></i> CSS</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/sporton.png" alt="Sporton">
+                        <div class="project-overlay">
+                            <a href="https://sporton.website" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Sporton</h3>
+                        <p data-i18n="projectText2">Like a linkedin but it has been made for Athletics.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-react icon-react"></i> NextJs</span>
+                            <span><i class="fas fa-file-code"></i> TypeScript</span>
+                            <span><i class="fab fa-css3-alt"></i> Tailwind</span>
+                            <span><i class="fab fa-html5"></i> HTML</span>
+                            <!-- <span><i class="fa-brands fa-node-js"</i> NodeJs</span> -->
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/12.png" alt="Bezrah">
+                        <div class="project-overlay">
+                            <a href="https://bezrah.org" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bezrah</h3>
+                        <p data-i18n="projectText3">It focuses on promoting sustainability through urban farming and sustainable building materials, enhancing the quality of life and built environments. .</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-react icon-react"></i> NextJs</span>
+                            <span><i class="fas fa-file-code"></i> TypeScript</span>
+                            <span><i class="fab fa-css3-alt"></i> Tailwind</span>
+                            <span><i class="fab fa-html5"></i> HTML</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/5amila.png" alt="chatbot">
+                        <div class="project-overlay">
+                            <a href="https://5amila.vercel.app/e" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>5amila</h3>
+                        <p data-i18n="projectText4">A hair transplant website help the people to make hair operations and transplanting.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-react icon-react"></i> ReactJs</span>
+                            <span><i class="fas fa-file-code"></i> TypeScript</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                            <span><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/23.png" alt="chatbot">
+                        <div class="project-overlay">
+                            <a href="https://chatbot-banha.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ChatBot</h3>
+                        <p data-i18n="projectText5">A Brainstorm team bonding activities for our work retreat.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-laravel"></i> Laravel</span>
+                            <span><i class="fab fa-php"></i> PHP</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                            <span><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="arcade" class="arcade-section">
+      <div class="arcade-shell">
+        <p class="section-kicker" data-i18n="arcadeKicker">TAKE A QUICK BREAK</p>
+        <h2 class="section-title">NEON <span class="gradient-text">ARCADE</span></h2>
+        <div class="title-underline"></div>
+        <p class="arcade-intro" data-i18n="arcadeIntro">A tiny JavaScript arcade game. Collect energy orbs, avoid the glitch blocks, and beat your best score.</p>
+        <div class="arcade-layout">
+          <div class="arcade-game-card">
+            <div class="arcade-topbar"><div class="arcade-live"><span></span> SYSTEM ONLINE</div><div class="arcade-scoreboard"><div><small>SCORE</small><strong id="game-score">0000</strong></div><div><small>BEST</small><strong id="game-best">0000</strong></div></div></div>
+            <div class="game-stage" id="game-stage"><canvas id="neon-game" aria-label="Neon Arcade game area"></canvas><div class="game-overlay" id="game-overlay"><div class="game-overlay-content"><span class="game-chip"><i class="fas fa-gamepad"></i> MINI GAME</span><h3 id="game-message">Ready to play?</h3><p id="game-submessage">Move your ship, collect the glowing orbs, and dodge the glitch blocks.</p><button class="game-start-btn" id="game-start" type="button">START GAME <i class="fas fa-play"></i></button></div></div><div class="game-scanlines" aria-hidden="true"></div></div>
+            <div class="arcade-controls"><span><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> to move</span><span class="game-hint"><i class="fas fa-bolt"></i> Grab cyan energy</span></div>
+            <div class="touch-controls" aria-label="Touch game controls"><button type="button" data-move="left" aria-label="Move left"><i class="fas fa-chevron-left"></i></button><button type="button" data-move="right" aria-label="Move right"><i class="fas fa-chevron-right"></i></button></div>
+          </div>
+          <aside class="arcade-info"><div class="arcade-info-icon"><i class="fas fa-crosshairs"></i></div><p class="arcade-label">THE MISSION</p><h3>Stay sharp.<br><span class="gradient-text">Keep moving.</span></h3><p>Every orb adds points. The longer you survive, the faster the glitches fall. How high can you score?</p><div class="arcade-stat"><span><i class="fas fa-circle"></i> Energy orb</span><b>+10 PTS</b></div><div class="arcade-stat"><span><i class="fas fa-square"></i> Glitch block</span><b>GAME OVER</b></div><div class="arcade-footer"><span class="arcade-pulse"></span> BUILT WITH HTML • CSS • JS</div></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <p class="section-kicker" data-i18n="contactKicker">LET’S BUILD SOMETHING</p>
+            <h2 class="section-title"><span data-i18n="contact">CONTACT</span> <span class="gradient-text" data-i18n="me">ME</span></h2>
+            <div class="title-underline"></div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3 data-i18n="emailLabel">Email</h3>
+                        <p>ziaeldeep84@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h3 data-i18n="phoneLabel">Phone</h3>
+                        <p>+201552462629</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3 data-i18n="locationLabel">Location</h3>
+                        <p data-i18n="locationValue">Cairo, Egypt</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" data-i18n="yourName">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" data-i18n="yourEmail">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject" data-i18n="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" data-i18n="yourMessage">Your Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span data-i18n="sendMessage">Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <p id="contact-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>Ziad Eldeep</h3>
+                <p data-i18n="footerRole">Full Stack Developer</p>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://github.com/ZiaEldeep137" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ziad-eldeep-21914a216/" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/z01025381989" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/ziad_amin137/">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+            
+            <div class="footer-contact">
+                <a href="mailto:ziaeldeep84@gmail.com"><i class="fas fa-envelope"></i> ziaeldeep84@gmail.com</a>
+                <a href="tel:+201552462629"><i class="fas fa-phone"></i> +201552462629</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Ziad Eldeep. <span data-i18n="rights">All rights reserved.</span></p>
+                <a href="#home" class="scroll-top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
